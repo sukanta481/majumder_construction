@@ -1,6 +1,11 @@
 Options -Indexes -MultiViews
 DirectoryIndex index.php
 RewriteEngine On
+
+# Live server only: hide the folder name (locally the path starts differently).
+RewriteCond %{THE_REQUEST} ^[A-Z]+\s/public_html(/|\s|\?)
+RewriteRule ^([A-Za-z0-9][A-Za-z0-9/._-]*)?$ /$1 [R=301,L]
+
 RewriteRule ^projects/([a-z0-9-]+)/?$ project.php?slug=$1 [L]
 RewriteRule ^(projects|about|contact|enquiry|thank-you|privacy|rera-disclaimer)/?$ $1.php [L]
 RewriteCond %{REQUEST_FILENAME} !-f

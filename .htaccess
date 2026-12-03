@@ -1,0 +1,7 @@
+# On the live server the whole repository sits in the web root.
+# Every request is sent into public_html/, so nothing outside it can be opened.
+Options -Indexes
+RewriteEngine On
+RewriteRule ^\.well-known/ - [L]
+RewriteRule ^public_html/ - [L]
+RewriteRule ^(.*)$ public_html/$1 [L]
