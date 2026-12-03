@@ -1,0 +1,15 @@
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="foot-grid">
+    <div><p class="foot-name"><?= e(site()['name']) ?></p><p>Promoter and builder since <?= e(site()['since']) ?>.<br>Owner: <?= e(site()['owner']) ?></p></div>
+    <div><h2>Website</h2><a href="<?= e(url('projects')) ?>">Projects</a><a href="<?= e(url('#progress')) ?>">Building progress</a><a href="<?= e(url('about')) ?>">About</a><a href="<?= e(url('contact')) ?>">Contact</a></div>
+    <div><h2>Contact</h2><a href="tel:<?= e(site()['phone']) ?>"><?= e(site()['phone_display']) ?></a><a href="mailto:<?= e(site()['email']) ?>"><?= e(site()['email']) ?></a></div>
+    <div><h2>RERA</h2><p>Check a project's registration on the West Bengal RERA website.</p><a href="https://rera.wb.gov.in">rera.wb.gov.in</a></div>
+  </div>
+  <p class="legal">&copy; <?= date('Y') ?> <?= e(site()['name']) ?>. Drawings on this website are illustrations. <a href="<?= e(url('privacy')) ?>">Privacy</a> <a href="<?= e(url('rera-disclaimer')) ?>">RERA disclaimer</a></p>
+</div></footer>
+<?php if (config('preview') === true): ?><p class="preview">Preview: "Sample" projects are not real</p><?php endif ?>
+<div class="bar"><a href="tel:<?= e(site()['phone']) ?>"><?= icon('phone') ?>Call</a>
+<?php if (site()['whatsapp'] !== ''): ?><a href="https://wa.me/<?= e(ltrim(site()['whatsapp'], '+')) ?>">WhatsApp</a><?php else: ?><a href="<?= e(url('contact')) ?>"><?= icon('mail') ?>Enquire</a><?php endif ?></div>
+</body>
+</html>

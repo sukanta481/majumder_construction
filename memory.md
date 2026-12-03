@@ -1,0 +1,20 @@
+# Memory
+
+## Done
+- 2026-12-03: Research report (`docs/research/report.html`)
+- 2026-12-03: Chose PHP + data file. Planning files and folders created.
+- 2026-12-03: Phase 2 preview: home, project page, 404. Samples live in `private/data/projects.sample.json` and show only when `preview` is true in config.
+- 2026-12-03: User found the first design generic. Redesigned around drawings of the building at each stage.
+- 2026-12-03: User approved the redesign. Phase 3 pages built. Email changed to majumdarconstruction20@gmail.com.
+- 2026-12-03: Hamburger menu. Enquiry form built with PHPMailer 6.12.0 and tested with a fake mail server. Real mailbox not tested.
+
+## Decisions
+- Spelling "Majumder"
+- No database, no admin panel; we edit the JSON data
+- Vivanta's planning files are the model, not its Laravel code
+
+## Next
+Phase 4: real mailbox test, then SEO. Update the privacy page when fonts move. Legal text needs a lawyer. Local address is 127.0.0.1 (localhost has too many cookies in the user's Chrome). Still open: self-host fonts (Google Fonts for now), light logo for footer.
+
+## Waiting on the client
+See `docs/client-info.md`.

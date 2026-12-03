@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="hi-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Majumder Construction: website research report</title>
+<link href="https://fonts.googleapis.com/css2?family=PT+Serif:wght@400;700&family=Source+Serif+4:wght@400;600&family=Lora:wght@400;600&family=Hind+Siliguri:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0B0B0B;--orange:#CD4B03;--deep:#A83C02;--light:#F27A35;--concrete:#F5F3F0;--char:#1C1A18;--stone:#5A5550;--green:#2E6B45;--blue:#2B5C86;--line:#DDD8D2}
+*{box-sizing:border-box}
+body{margin:0;font:400 17px/1.6 "Hind Siliguri",sans-serif;color:var(--ink);background:#fff}
+main{max-width:920px;margin:0 auto;padding:40px 20px 80px}
+h1,h2,h3{font-family:"PT Serif",serif;line-height:1.2}
+h1{font-size:clamp(30px,5vw,44px);margin:24px 0 8px}
+h2{font-size:28px;margin:64px 0 12px;padding-top:20px;border-top:3px solid var(--ink)}
+h3{font-size:20px;margin:28px 0 6px}
+p,li{max-width:70ch}
+a{color:var(--deep)}
+.logo{width:260px;max-width:70%;height:auto}
+.box{background:var(--concrete);padding:18px 22px;margin:18px 0}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:560px}
+th,td{text-align:left;vertical-align:top;padding:10px 14px 10px 0;border-bottom:1px solid var(--line)}
+th{font-weight:600}
+.sw{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px}
+.sw div{padding:60px 14px 12px;font-size:15px;line-height:1.35;border:1px solid var(--line)}
+.sw b{display:block;font-size:17px}
+.font{font-size:clamp(24px,5vw,46px);line-height:1.2;margin:2px 0 16px;letter-spacing:.01em}
+pre{background:var(--char);color:#fff;padding:18px;overflow-x:auto;font:14px/1.55 Consolas,monospace}
+.wires{display:grid;grid-template-columns:1fr 190px;gap:28px;align-items:start}
+.w{border:2px solid var(--ink);font-size:14px;line-height:1.3}
+.w>div{padding:12px;border-bottom:1px solid var(--ink)}
+.w>div:last-child{border:0}
+.w .hero{background:var(--concrete);padding:34px 12px}
+.w .dark{background:var(--char);color:#fff}
+.w .cta{background:var(--orange);color:#fff}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:8px}
+.cards span{border:1px solid var(--stone);padding:26px 4px 6px;text-align:center}
+.demo{display:flex;gap:40px;align-items:center;flex-wrap:wrap}
+.tag{display:inline-block;color:#fff;padding:3px 10px;font-size:15px;font-weight:500;margin:0 6px 6px 0}
+@media(max-width:640px){.wires{grid-template-columns:1fr}}
+</style>
+</head>
+<body><main>
+<img class="logo" src="logo.png" alt="Majumder Construction logo">
+<h1>Website research report</h1>
+<p>3 December 2026. Abhi website ka koi code nahi bana hai. Yeh report approve hone ke baad planning files banengi.</p>
+
+<div class="box"><b>Short mein humari salah</b>
+<ul>
+<li><b>Banega:</b> bina database wali halki PHP website. Saare projects ek hi data file se aayenge.</li>
+<li><b>Colors:</b> logo ka orange aur black, saath mein white aur concrete grey.</li>
+<li><b>Fonts:</b> headings PT Serif, baaki text Hind Siliguri.</li>
+<li><b>Khaas pehchaan:</b> logo ki 5 buildings project ka progress dikhayengi.</li>
+<li><b>Sabse pehle chahiye:</b> project list, photos, aur har project ka RERA number.</li>
+</ul></div>
+
+<h2>1. Logo ki jaanch</h2>
+<p>Files naap kar yeh mila:</p>
+<div class="scroll"><table>
+<tr><th>Kya mila</th><th>Asar</th><th>Kya karein</th></tr>
+<tr><td>SVG ke andar sirf ek PNG photo hai (1.5 MB)</td><td>Website slow hogi, aur logo zoom par dhundhla hoga</td><td>Asli vector SVG dobara banayein</td></tr>
+<tr><td>Print PDF mein bhi photo hai, RGB color mein</td><td>Bade hoarding ya press print ke liye theek nahi</td><td>Vector se naya CMYK PDF</td></tr>
+<tr><td>512 icon mein lehrein neeche se kati hain</td><td>Browser tab ka icon adhoora dikhega</td><td>Icon dobara crop karein</td></tr>
+<tr><td>Emblem PNG ka background transparent nahi hai</td><td>Dark section par white dabba dikhega</td><td>Transparent emblem banayein</td></tr>
+<tr><td>"White" logo ka matlab white background hai</td><td>Dark footer ke liye logo nahi hai</td><td>White text wala version banayein</td></tr>
+<tr><td>Chauthi building lehar ke neeche nikalti hai, paas mein chhota kaanta hai</td><td>Galti jaisi lagti hai</td><td>Client se poochkar saaf karein</td></tr>
+</table></div>
+<p><b>Spelling:</b> logo wali pakki hai, "Majumder".</p>
+
+<h2>2. Dusre builders kya karte hain</h2>
+<div class="scroll"><table>
+<tr><th>Website</th><th>Kya mila</th><th>Hum kya lenge</th></tr>
+<tr><td><a href="https://ambujaneotia.com/our-business/real-estate">Ambuja Neotia</a></td><td>Ongoing aur Completed tabs</td><td>Status ke hisaab se projects baantna</td></tr>
+<tr><td><a href="https://www.srijanrealty.com/">Srijan</a></td><td>Card par "Under Construction" tag, WhatsApp button</td><td>Dono</td></tr>
+<tr><td><a href="https://www.merlinprojects.com/">Merlin</a></td><td>Card par completion date, chhota enquiry form, consent line</td><td>Teeno</td></tr>
+<tr><td><a href="https://www.psgroup.in/">PS Group</a></td><td>Card par price, lekin popup form mein kai sawaal</td><td>Price lenge, lamba form nahi</td></tr>
+</table></div>
+<p><b>Humara mauka:</b> in pages ke text mein humein construction ka stage-wise progress nahi mila. Majumder ki site yahi saaf dikha sakti hai. Yeh sirf in 4 pages ki jaanch hai, poori market ki nahi.</p>
+
+<h2>3. RERA ke niyam</h2>
+<p>West Bengal RERA ke March 2024 ke aadesh par <a href="https://www.livelaw.in/consumer-cases/west-bengal-rera-registration-website-addresses-advertisements-252995">LiveLaw ki report</a> ke mutabik, registered project ke advertisement mein:</p>
+<ul>
+<li>Registration number aur WBRERA website ka pata saaf dikhna chahiye.</li>
+<li>Jagah: upar right corner. Size: project ke naam ke font ka kam se kam ek-tihai.</li>
+<li>Jurmana project ki anumaanit laagat ka 5% tak ho sakta hai.</li>
+</ul>
+<p>Report mein websites ka naam alag se nahi likha. Phir bhi hum yeh niyam har project card aur page par lagayenge. QR code ki zaroorat ka West Bengal source nahi mila.</p>
+<div class="box"><b>Upcoming projects par dhyaan dein.</b> RERA ki Section 3 ke tahat, jis project ko registration chahiye, uska prachaar registration se pehle nahi ho sakta. Isliye bina number wala project live nahi karenge, jab tak client ka vakeel chhoot confirm na kare. Humne aadesh ki original copy nahi padhi; launch se pehle vakeel se jaanch zaroori hai.</div>
+
+<h2>4. Website kaise banegi</h2>
+<div class="scroll"><table>
+<tr><th>Tareeka</th><th>Fayda</th><th>Nuksaan</th></tr>
+<tr><td><b>A. PHP + data file (hamari salah)</b></td><td>Database nahi. Header ek jagah. Project ek file mein badlo, har page par badlega. XAMPP aur Hostinger dono par chalega.</td><td>Pure HTML nahi hai; server par PHP chahiye</td></tr>
+<tr><td>B. Pure HTML</td><td>Sabse simple hosting</td><td>Header ya status badalne ke liye kai pages edit karne padenge</td></tr>
+<tr><td>C. Laravel, Vivanta jaisa</td><td>Admin panel aur CRM</td><td>Is kaam ke liye bahut bada; database aur zyada dekhbhaal</td></tr>
+</table></div>
+<p><b>A mein kami:</b> client khud admin panel se update nahi kar payega. Aap data file badlenge. Client ko khud karna ho, toh admin panel ka faisla abhi lena hoga.</p>
+
+<h3>Vivanta se kya lenge</h3>
+<p>Vivanta Laravel 12 aur Filament CRM par hai, aur iska code folder static site par fit nahi hota. Hum uski <b>planning files aur page ki soch</b> lenge: kam sawaal wale form, har page par bharosa dikhane wali jaankari, aur jhoothe numbers ya reviews nahi.</p>
+
+<h3>Proposed file structure</h3>
+<pre>Majumder_construction/
+├── CLAUDE.md            kaam ke niyam
+├── PRD.md               kya banana hai
+├── architecture.md      kaise banega
+├── design.md            colors, fonts, layout
+├── phases.md            kaam ka order
+├── memory.md            kya ho gaya, kya baaki
+├── docs/
+│   ├── research/        yeh report
+│   └── deployment.md    Hostinger steps
+├── private/             browser se nahi khulta
+│   ├── config.example.php
+│   ├── data/
+│   │   ├── site.json        phone, address, email
+│   │   └── projects.json    saare projects
+│   ├── includes/            header, footer, cards, form
+│   └── lib/                 data padhna, email bhejna
+└── public_html/         sirf yeh hissa public hai
+    ├── index.php
+    ├── projects.php
+    ├── project.php          har project ka page
+    ├── about.php
+    ├── contact.php
+    ├── enquiry.php          form yahan aata hai
+    ├── thank-you.php
+    ├── privacy.php
+    ├── rera-disclaimer.php
+    ├── 404.php
+    ├── sitemap.php
+    ├── robots.txt
+    ├── .htaccess            saaf URLs, HTTPS
+    └── assets/              css, js, fonts, images</pre>
+
+<h3>Hostinger</h3>
+<ul>
+<li>Git se deploy ho sakta hai. <a href="https://www.hostinger.com/support/1583302-how-to-deploy-a-git-repository-in-hostinger/">Default folder <code>public_html</code> hai</a>. Upar ke structure mein <code>private/</code> usse bahar hai, isliye deployment ka tareeka pehle test karenge.</li>
+<li>Server email ki limit <a href="https://www.hostinger.com/support/6976044-parameters-and-limits-of-hosting-plans-in-hostinger/">10 per minute aur 100 per day</a> hai. Hum Hostinger ki salah ke mutabik SMTP se email bhejenge.</li>
+<li>Sabse chhote shared plan mein 10 GB disk hai. Photos WebP mein rakhenge.</li>
+</ul>
+
+<h2>5. Colors</h2>
+<p>Orange aur black seedhe logo se naape hain. Baaki colors inke saath banaye hain.</p>
+<div class="sw">
+<div style="background:#CD4B03;color:#fff"><b>Brick orange</b>#CD4B03<br>Buttons, progress</div>
+<div style="background:#A83C02;color:#fff"><b>Deep orange</b>#A83C02<br>Links, hover, chhota text</div>
+<div style="background:#0B0B0B;color:#fff"><b>Logo black</b>#0B0B0B<br>Headings, text</div>
+<div style="background:#1C1A18;color:#fff"><b>Charcoal</b>#1C1A18<br>Footer</div>
+<div style="background:#F5F3F0"><b>Concrete</b>#F5F3F0<br>Alag section</div>
+<div style="background:#5A5550;color:#fff"><b>Stone</b>#5A5550<br>Chhoti jaankari</div>
+<div style="background:#F27A35"><b>Light orange</b>#F27A35<br>Sirf dark background par</div>
+<div style="background:#fff"><b>White</b>#FFFFFF<br>Main background</div>
+</div>
+<p><b>Contrast test</b> (chhote text ke liye 4.5 chahiye):</p>
+<ul>
+<li>White par brick orange: 4.56, pass, par mushkil se.</li>
+<li>Concrete par brick orange: 4.12, fail. Wahan deep orange: 5.72, pass.</li>
+<li>Charcoal par light orange: 6.29, pass.</li>
+</ul>
+<p>Andaaza: 70% white aur concrete, 20% black, 10% orange. Zyada orange se buttons ki ahmiyat kam ho jaati hai.</p>
+<p><span class="tag" style="background:#CD4B03">Ongoing</span><span class="tag" style="background:#2E6B45">Completed</span><span class="tag" style="background:#2B5C86">Upcoming</span><br>Status hamesha shabd ke saath dikhega, sirf color se nahi.</p>
+
+<h2>6. Fonts</h2>
+<p>Logo ke akshar serif hain, yaani kinaron par chhoti lakeerein hain. Teen milte-julte free fonts:</p>
+<img class="logo" src="logo.png" alt="">
+<p><b>PT Serif (hamari salah)</b></p><div class="font" style="font-family:'PT Serif'">MAJUMDER CONSTRUCTION</div>
+<p>Source Serif 4</p><div class="font" style="font-family:'Source Serif 4'">MAJUMDER CONSTRUCTION</div>
+<p>Lora</p><div class="font" style="font-family:'Lora'">MAJUMDER CONSTRUCTION</div>
+<p>Logo mein asli font kaunsa hai, yeh confirm nahi hai. Logo hamesha image hi rahega; font sirf headings ke liye hai.</p>
+<p><b>Body: Hind Siliguri.</b> 2 BHK, 850 sq ft, ₹45 lakh. Yeh Bengali bhi likhta hai: আপনার নতুন বাড়ি। Baad mein Bangla jodna aasaan hoga.</p>
+<div class="scroll"><table>
+<tr><th>Jagah</th><th>Mobile</th><th>Desktop</th><th>Font</th></tr>
+<tr><td>Hero heading</td><td>34px</td><td>60px</td><td>PT Serif 700</td></tr>
+<tr><td>Section heading</td><td>26px</td><td>38px</td><td>PT Serif 700</td></tr>
+<tr><td>Card heading</td><td>20px</td><td>22px</td><td>PT Serif 700</td></tr>
+<tr><td>Text</td><td>16px</td><td>17px</td><td>Hind Siliguri 400</td></tr>
+<tr><td>Button</td><td>16px</td><td>16px</td><td>Hind Siliguri 600</td></tr>
+</table></div>
+<p>Fonts apne server par rakhenge, taaki Google par nirbhar na rahein.</p>
+
+<h2>7. Layout aur design</h2>
+<h3>Khaas idea: 5 buildings se progress</h3>
+<div class="demo">
+<svg width="220" height="150" viewBox="0 0 220 150" role="img" aria-label="5 mein se 3 stage poore">
+<g fill="#CD4B03"><path d="M5 75l32-17v82H5z"/><path d="M50 32l32-14v122H50z"/><path d="M95 30l20-6V4h22v136H95z"/></g>
+<g fill="#fff" stroke="#5A5550" stroke-width="2"><path d="M150 34l28 11v95h-28z"/><path d="M190 70l26 14v56h-26z"/></g></svg>
+<div><b>Stage 3 of 5: Brickwork</b><br>Foundation, Structure, Brickwork,<br>Finishing, Handover</div></div>
+<p>Yeh ek sample hai. Stage ke naam client confirm karega. Har progress ke saath "last updated" date aur site ki asli photos hongi.</p>
+
+<h3>Homepage</h3>
+<div class="wires">
+<div class="w"><div>Logo &nbsp; Projects &nbsp; About &nbsp; Contact &nbsp; [Call]</div>
+<div class="hero"><b>Heading aur ek asli project ki badi photo</b><br>[Projects dekhein] [Site visit]</div>
+<div>Asli numbers: projects, families, saal</div>
+<div>Ongoing projects, progress ke saath<div class="cards"><span>Project</span><span>Project</span><span>Project</span></div></div>
+<div>Completed projects ki photos</div><div>Company aur promoter ki kahani</div>
+<div class="cta">Site visit form: naam, phone, project</div><div class="dark">Footer: pata, phone, RERA, privacy</div></div>
+<div class="w"><div>Logo &nbsp; Menu</div><div class="hero">Heading, photo<br>[Projects dekhein]</div><div>Asli numbers</div><div>Project<br><br></div><div>Project<br><br></div><div>Completed</div><div>About</div><div class="cta">Form</div><div class="dark">Footer</div><div><b>Call | WhatsApp</b> (hamesha neeche)</div></div>
+</div>
+
+<h3>Pages</h3>
+<ul>
+<li><b>Projects:</b> All, Ongoing, Completed, Upcoming filter.</li>
+<li><b>Ek project:</b> photo, RERA, status, progress, flat size, floor plan, suvidhayein, map, photos, enquiry.</li>
+<li><b>About:</b> promoter, anubhav, kaam ka tareeka.</li>
+<li><b>Contact:</b> form, map, phone, WhatsApp.</li>
+<li><b>Legal:</b> privacy, RERA disclaimer, 404.</li>
+</ul>
+<h3>Design ke niyam</h3>
+<ul>
+<li>Seedhe kone, jaise logo ki buildings. Shadow aur gradient nahi.</li>
+<li>Badi asli photos. Stock handshake ya chaabi wali photos nahi.</li>
+<li>Pehle mobile design. Test: 375, 768, 1024, 1440px.</li>
+<li>Button kam se kam 44px. Keyboard se bhi chalega. Animation kam, aur band karne ki setting maanega.</li>
+<li>Goal: mobile par main photo 2.5 second mein dikhe.</li>
+</ul>
+
+<h2>8. Kaam ka order</h2>
+<ol>
+<li>Aap yeh report approve karein.</li>
+<li>Planning files aur folders banenge.</li>
+<li>Logo theek hoga, client content dega.</li>
+<li>Homepage aur ek project page ka design; aap check karein.</li>
+<li>Baaki pages, form aur SEO.</li>
+<li>Mobile, speed, form aur RERA ki jaanch.</li>
+<li>Hostinger par test, phir live.</li>
+</ol>
+
+<h2>9. Client se kya chahiye</h2>
+<div class="box"><b>Mil gaya:</b> Owner Bappa Majumder. Since 2017. Phone +91 94774 33492. Email majumdarconstruction20@gmail.com.</div>
+<p><b>Abhi baaki:</b></p>
+<ul>
+<li>Company ki legal jaankari, domain aur Hostinger plan.</li>
+<li>WhatsApp number (phone wala hi hai ya alag), office ka pata.</li>
+<li>Har project: naam, jagah, status, RERA number (baad mein milega), flat size, floor plan, photos, possession date.</li>
+<li>Owner ka chhota parichay aur photo, aur aise numbers jinka saboot ho.</li>
+<li>Email kahan aaye, aur photos use karne ki ijazat.</li>
+</ul>
+<p><b>Naam par dhyaan:</b> web par <a href="https://www.commonfloor.com/majumder-construction/builder/5rt93i">Majumder Construction naam ki listing</a> aur milte-julte naam ki dusri companies mili. Confirm nahi hai ki inmein se koi aapka client hai, isliye wahan se koi jaankari nahi li.</p>
+</main></body></html>

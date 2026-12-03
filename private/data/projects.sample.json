@@ -1,0 +1,5 @@
+[
+  {"slug":"sample-project-one","name":"Sample Project One","status":"ongoing","rera_number":"","location":"Sample location","possession":"Sample date","stage":3,"last_updated":"2026-12-03","summary":"This is sample text. The real project description goes here.","units":[{"type":"2 BHK","size_sqft":850},{"type":"3 BHK","size_sqft":1150}],"amenities":["Lift","Parking","Water supply","Security"],"images":[],"floor_plans":[],"progress_photos":[]},
+  {"slug":"sample-project-two","name":"Sample Project Two","status":"ongoing","rera_number":"","location":"Sample location","possession":"Sample date","stage":1,"last_updated":"2026-12-03","summary":"This is sample text.","units":[{"type":"2 BHK","size_sqft":800}],"amenities":[],"images":[],"floor_plans":[],"progress_photos":[]},
+  {"slug":"sample-project-three","name":"Sample Project Three","status":"completed","rera_number":"","location":"Sample location","possession":"Handed over","stage":5,"last_updated":"2026-12-03","summary":"This is sample text.","units":[{"type":"3 BHK","size_sqft":1200}],"amenities":[],"images":[],"floor_plans":[],"progress_photos":[]}
+]
