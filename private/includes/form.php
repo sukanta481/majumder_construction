@@ -6,7 +6,7 @@ $chosen = $v['project'] ?? ($project ?? '');
 $bad = fn($k) => isset($errors[$k]) ? 'aria-invalid="true" aria-describedby="err-' . $k . '"' : '';
 $say = fn($k) => isset($errors[$k]) ? '<span class="err" id="err-' . $k . '">' . e($errors[$k]) . '</span>' : '';
 ?>
-<form class="form" id="form" method="post" action="<?= e(url('enquiry')) ?>#form" aria-label="Site visit request" novalidate>
+<form class="form" id="form" method="post" action="<?= e(url('enquiry')) ?>#form" aria-label="Site visit request" toolname="request_site_visit" tooldescription="Ask Majumder Construction to call back and arrange a visit to a project site" novalidate>
   <?php if ($errors): ?><p class="alert" role="alert"><?= e($errors['form'] ?? 'Please fix the marked fields.') ?><?php if (isset($errors['form'])): ?> <a href="tel:<?= e(site()['phone']) ?>">Call <?= e(site()['phone_display']) ?></a><?php endif ?></p><?php endif ?>
   <label>Your name<input name="name" type="text" autocomplete="name" maxlength="80" required value="<?= e($v['name'] ?? '') ?>" <?= $bad('name') ?>><?= $say('name') ?></label>
   <label>Mobile number<input name="phone" type="tel" autocomplete="tel" maxlength="20" required value="<?= e($v['phone'] ?? '') ?>" <?= $bad('phone') ?>><?= $say('phone') ?></label>

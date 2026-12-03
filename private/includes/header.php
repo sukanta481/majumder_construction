@@ -7,18 +7,29 @@
 <meta name="description" content="<?= e($description) ?>">
 <?php if (config('preview') === true || !empty($noindex)): ?><meta name="robots" content="noindex, nofollow"><?php endif ?>
 
+<?php if (empty($noindex)): ?><link rel="canonical" href="<?= e(canonical()) ?>">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="<?= e(site()['name']) ?>">
+<meta property="og:title" content="<?= e($title) ?>">
+<meta property="og:description" content="<?= e($description) ?>">
+<meta property="og:url" content="<?= e(canonical()) ?>">
+<meta property="og:image" content="<?= e(url('assets/img/brand/logo.png')) ?>">
+<script type="application/ld+json"><?= business_json() ?></script>
+<?php endif ?>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="<?= e(url('assets/css/site.css')) ?>?v=<?= filemtime(__DIR__ . '/../../public_html/assets/css/site.css') ?>">
+<?php $fonts = 'https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600&family=PT+Serif:wght@400;700&display=swap' ?>
+<link href="<?= e($fonts) ?>" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="<?= e($fonts) ?>" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="<?= e(asset('css/site.css')) ?>">
 <script>document.documentElement.classList.add('js')</script>
-<script src="<?= e(url('assets/js/site.js')) ?>?v=<?= filemtime(__DIR__ . '/../../public_html/assets/js/site.js') ?>" defer></script>
+<script src="<?= e(asset('js/site.js')) ?>" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <div class="strip"><div class="wrap"><span>Promoter and builder since <?= e(site()['since']) ?></span><span class="strip-links"><a href="mailto:<?= e(site()['email']) ?>"><?= icon('mail') ?><?= e(site()['email']) ?></a></span></div></div>
 <header class="top"><div class="wrap">
-  <a class="logo" href="<?= e(url()) ?>"><img src="<?= e(url('assets/img/brand/logo.png')) ?>" width="480" height="236" alt="Majumder Construction, home"></a>
+  <a class="logo" href="<?= e(url()) ?>"><img src="<?= e(asset('img/brand/logo.webp')) ?>" width="264" height="130" alt="Majumder Construction, home"></a>
   <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><span></span><span></span><span></span></button>
   <nav id="menu" aria-label="Main">
 <?php foreach (['projects' => 'Projects', '#progress' => 'Progress', 'about' => 'About', 'contact' => 'Contact'] as $path => $label): ?>

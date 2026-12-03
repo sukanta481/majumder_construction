@@ -33,6 +33,6 @@ if (!$errors) {
     }
 }
 http_response_code($code);
-view('header', ['title' => 'Contact Majumder Construction', 'description' => '', 'page' => 'contact']);
+view('header', ['title' => 'Contact Majumder Construction', 'description' => '', 'page' => 'contact', 'noindex' => true]);
 view('contact', ['main' => true, 'values' => $values, 'errors' => $errors]);
 view('footer');

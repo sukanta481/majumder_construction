@@ -1,11 +1,19 @@
 <?php
 require_once __DIR__ . '/../private/lib/app.php';
 
+header('Vary: Accept');
+header('Link: <' . url('llms.txt') . '>; rel="alternate"; type="text/plain"');
+if (stripos($_SERVER['HTTP_ACCEPT'] ?? '', 'text/markdown') !== false) {
+    $markdown = true;
+    require __DIR__ . '/llms.php';
+    exit;
+}
+
 $list = projects();
 usort($list, fn($a, $b) => ($b['status'] === 'ongoing') <=> ($a['status'] === 'ongoing'));
 view('header', [
     'title' => 'Majumder Construction: promoter and builder since 2017',
-    'description' => 'See Majumder Construction projects and the building stage each one has reached.',
+    'description' => 'Majumder Construction is a real estate promoter and builder, led by Bappa Majumder since 2017. See each project and the building stage it has reached.',
 ]);
 ?>
 <section class="hero">

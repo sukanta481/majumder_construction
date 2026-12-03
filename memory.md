@@ -10,6 +10,7 @@
 - 2026-12-03: Installed the Hostinger plugin 1.2.0 for Claude Code (user scope).
 - 2026-12-03: Code on GitHub: sukanta481/majumder_construction. User chose to keep it public, so never commit secrets or private client data.
 - 2026-12-03: Live at majumderconstruction.in. Pushing to `main` deploys by itself (docs/deployment.md). Live config has no SMTP yet, so the form is hidden.
+- 2026-12-03: Speed and AI fixes: fonts no longer block the page, WebP logo, year-long file cache, robots.txt, sitemap, llms.txt, JSON-LD, canonical and share tags. Before: mobile 96, desktop 100, AI scan 48.
 
 ## Decisions
 - Spelling "Majumder"

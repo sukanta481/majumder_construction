@@ -72,6 +72,50 @@ function url(string $path = ''): string
     return rtrim(config('base_url'), '/') . '/' . ltrim($path, '/');
 }
 
+/** Versioned address of a file in assets/, so it can be cached for long. */
+function asset(string $path): string
+{
+    return url("assets/$path") . '?v=' . filemtime(__DIR__ . "/../../public_html/assets/$path");
+}
+
+/** Address of this page without query string, for search engines. */
+function canonical(): string
+{
+    $path = (string) parse_url($_SERVER['REQUEST_URI'] ?? '', PHP_URL_PATH);
+    $base = rtrim((string) parse_url(config('base_url'), PHP_URL_PATH), '/');
+    if ($base !== '' && strpos($path, $base) === 0) {
+        $path = substr($path, strlen($base));
+    }
+    $path = trim(preg_replace('/\.php$/', '', $path), '/');
+    return url($path === 'index' ? '' : $path);
+}
+
+/** Business details in the format search engines and AI tools read. */
+function business_json(): string
+{
+    $s = site();
+    $org = [
+        '@type' => 'Organization',
+        '@id' => url('#business'),
+        'name' => $s['name'],
+        'url' => url(),
+        'logo' => url('assets/img/brand/logo.png'),
+        'description' => "Real estate promoter and builder, led by {$s['owner']} since {$s['since']}.",
+        'foundingDate' => (string) $s['since'],
+        'founder' => ['@type' => 'Person', 'name' => $s['owner']],
+        'telephone' => $s['phone'],
+        'email' => $s['email'],
+    ];
+    if ($s['address'] !== '') {
+        $org['address'] = $s['address'];
+    }
+    return json_encode(['@context' => 'https://schema.org', '@graph' => [
+        $org,
+        ['@type' => 'WebSite', '@id' => url('#website'), 'name' => $s['name'], 'url' => url(), 'publisher' => ['@id' => url('#business')]],
+        ['@type' => 'WebPage', '@id' => canonical(), 'url' => canonical(), 'isPartOf' => ['@id' => url('#website')], 'about' => ['@id' => url('#business')]],
+    ]], JSON_HEX_TAG | JSON_UNESCAPED_SLASHES | JSON_THROW_ON_ERROR);
+}
+
 function stage_text(array $p): string
 {
     $n = max(0, min(5, (int) ($p['stage'] ?? 0)));

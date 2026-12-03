@@ -30,7 +30,7 @@ view('header', ['title' => $p['name'] . ': Majumder Construction', 'description'
   <?php if (!empty($p['amenities'])): ?><div><h2>Amenities</h2><ul class="plain"><?php foreach ($p['amenities'] as $a): ?><li><?= e($a) ?></li><?php endforeach ?></ul></div><?php endif ?>
 </div></section>
 <?php foreach (['floor_plans' => 'Floor plans', 'progress_photos' => 'Site photos'] as $key => $label): if (empty($p[$key])) continue; ?>
-<section><div class="wrap"><h2><?= $label ?></h2><div class="cards"><?php foreach ($p[$key] as $img): ?><figure><img class="photo" loading="lazy" width="1200" height="800" src="<?= e(url('assets/img/projects/' . $img['file'])) ?>" alt="<?= e($img['alt']) ?>"><?php if (!empty($img['date'])): ?><figcaption><?= e(show_date($img['date'])) ?></figcaption><?php endif ?></figure><?php endforeach ?></div></div></section>
+<section><div class="wrap"><h2><?= $label ?></h2><div class="cards"><?php foreach ($p[$key] as $img): ?><figure><img class="photo" loading="lazy" width="1200" height="800" src="<?= e(asset('img/projects/' . $img['file'])) ?>" alt="<?= e($img['alt']) ?>"><?php if (!empty($img['date'])): ?><figcaption><?= e(show_date($img['date'])) ?></figcaption><?php endif ?></figure><?php endforeach ?></div></div></section>
 <?php endforeach;
 view('contact', ['subject' => 'Enquiry: ' . $p['name'], 'project' => $p['slug']]);
 view('footer');
