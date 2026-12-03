@@ -11,6 +11,7 @@
 - 2026-12-03: Code on GitHub: sukanta481/majumder_construction. User chose to keep it public, so never commit secrets or private client data.
 - 2026-12-03: Live at majumderconstruction.in. Pushing to `main` deploys by itself (docs/deployment.md). Live config has no SMTP yet, so the form is hidden.
 - 2026-12-03: Speed and AI fixes: fonts no longer block the page, WebP logo, year-long file cache, robots.txt, sitemap, llms.txt, JSON-LD, canonical and share tags. Before: mobile 96, desktop 100, AI scan 48.
+- 2026-12-03: Fonts self-hosted in `assets/fonts/`. Privacy page updated.
 
 ## Decisions
 - Spelling "Majumder"
@@ -18,7 +19,7 @@
 - Vivanta's planning files are the model, not its Laravel code
 
 ## Next
-Phase 4: real mailbox test, then SEO. Update the privacy page when fonts move. Legal text needs a lawyer. Local address is 127.0.0.1 (localhost has too many cookies in the user's Chrome). Still open: self-host fonts (Google Fonts for now), light logo for footer.
+Phase 4: real mailbox test, then SEO. Legal text needs a lawyer. Local address is 127.0.0.1 (localhost has too many cookies in the user's Chrome). Still open: light logo for footer.
 
 ## Waiting on the client
 See `docs/client-info.md`.

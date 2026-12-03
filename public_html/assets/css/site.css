@@ -1,3 +1,7 @@
+@font-face{font-family:"PT Serif";font-weight:700;font-display:swap;src:url(../fonts/pt-serif-700.woff2) format("woff2")}
+@font-face{font-family:"Hind Siliguri";font-weight:400;font-display:swap;src:url(../fonts/hind-siliguri-400.woff2) format("woff2")}
+@font-face{font-family:"Hind Siliguri";font-weight:500;font-display:swap;src:url(../fonts/hind-siliguri-500.woff2) format("woff2")}
+@font-face{font-family:"Hind Siliguri";font-weight:600;font-display:swap;src:url(../fonts/hind-siliguri-600.woff2) format("woff2")}
 :root{--orange:#CD4B03;--orange-deep:#A83C02;--orange-light:#F27A35;--ink:#0B0B0B;--charcoal:#1C1A18;--stone:#5A5550;--concrete:#F5F3F0;--white:#FFFFFF;--green:#2E6B45;--blue:#2B5C86;--line:#DDD8D2;--line-dark:#45403B;--soft:#C9C4BE;--serif:"PT Serif",Georgia,serif;--sans:"Hind Siliguri",sans-serif}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:88px}

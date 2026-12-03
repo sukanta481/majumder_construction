@@ -11,7 +11,7 @@ view('header', ['title' => 'Privacy: Majumder Construction', 'description' => 'H
   <h2>What this website stores</h2>
   <p>The pages of this website do not set cookies. To stop spam, the form keeps a coded form of your IP address with the time of your request. It is cleared when the form is next used after one day. Our hosting company may keep standard server records, such as your IP address and the pages you opened.</p>
   <h2>Other services</h2>
-  <p>This website loads its fonts from Google, so Google receives your IP address when you open a page. Links to other websites follow their own privacy rules.</p>
+  <p>Links to other websites follow their own privacy rules.</p>
   <h2>Ask us</h2>
   <p>To ask about your details or have them removed, email <a href="mailto:<?= e(site()['email']) ?>"><?= e(site()['email']) ?></a>.</p>
 </div>

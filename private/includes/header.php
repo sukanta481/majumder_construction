@@ -16,11 +16,8 @@
 <meta property="og:image" content="<?= e(url('assets/img/brand/logo.png')) ?>">
 <script type="application/ld+json"><?= business_json() ?></script>
 <?php endif ?>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<?php $fonts = 'https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600&family=PT+Serif:wght@400;700&display=swap' ?>
-<link href="<?= e($fonts) ?>" rel="stylesheet" media="print" onload="this.media='all'">
-<noscript><link href="<?= e($fonts) ?>" rel="stylesheet"></noscript>
+<link rel="preload" href="<?= e(url('assets/fonts/pt-serif-700.woff2')) ?>" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="<?= e(url('assets/fonts/hind-siliguri-400.woff2')) ?>" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="<?= e(asset('css/site.css')) ?>">
 <script>document.documentElement.classList.add('js')</script>
 <script src="<?= e(asset('js/site.js')) ?>" defer></script>
