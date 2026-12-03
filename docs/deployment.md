@@ -1,14 +1,18 @@
 # Hostinger deployment
 
-1. Upload the contents of `public_html/` to the domain's `public_html/`.
-2. Upload `private/` beside it, not inside it.
-3. Copy `private/config.example.php` to `private/config.php` on the server and fill it in.
-4. Choose PHP 8.2 or newer and turn on SSL.
-5. Check `preview` and `debug` are false. Do not upload `projects.sample.json`.
-6. Open `/private/data/site.json` in a browser: it must not load.
-7. Send a test enquiry.
+Live site: https://majumderconstruction.in (Business plan)
 
-Do not deploy the repo straight into `public_html` with Git: that would put the docs and `private/` in the public folder. Test any Git setup on a subdomain first.
+Every push to `main` on GitHub (`sukanta481/majumder_construction`) goes live by itself. Test locally before pushing.
+
+## How it stays safe
+The whole repo sits in the domain's web root. The root `.htaccess` sends every request into `public_html/`, so `private/`, docs and `.git` cannot be opened. Never remove it or `private/.htaccess`.
+
+`private/config.php` is not in Git. It was uploaded to the server by hand; edit it in hPanel > File Manager. Keep `preview` and `debug` false.
+
+## After a push
+1. Open the site and check the change.
+2. Open `/private/data/site.json` and `/CLAUDE.md`: neither must load.
+3. If it says "Website setup is not complete.", `private/config.php` is missing. Copy `config.example.php` and set `base_url` to `https://majumderconstruction.in`.
 
 ## Email setup (`private/config.php`)
 Type the password yourself, on the server. Never put it in chat or Git.

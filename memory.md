@@ -7,8 +7,9 @@
 - 2026-12-03: User found the first design generic. Redesigned around drawings of the building at each stage.
 - 2026-12-03: User approved the redesign. Phase 3 pages built. Email changed to majumdarconstruction20@gmail.com.
 - 2026-12-03: Hamburger menu. Enquiry form built with PHPMailer 6.12.0 and tested with a fake mail server. Real mailbox not tested.
-- 2026-12-03: Installed the Hostinger plugin 1.2.0 for Claude Code (user scope). Not signed in yet.
+- 2026-12-03: Installed the Hostinger plugin 1.2.0 for Claude Code (user scope).
 - 2026-12-03: Code on GitHub: sukanta481/majumder_construction. User chose to keep it public, so never commit secrets or private client data.
+- 2026-12-03: Live at majumderconstruction.in. Pushing to `main` deploys by itself (docs/deployment.md). Live config has no SMTP yet, so the form is hidden.
 
 ## Decisions
 - Spelling "Majumder"
