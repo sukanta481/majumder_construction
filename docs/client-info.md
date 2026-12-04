@@ -11,7 +11,7 @@
 
 ## Abhi baaki
 - Ongoing projects ki details
-- Projects ki photos (asli, client ki permission ke saath)
+- Swarnabha Apartment ki photo; baaki 4 ki photos 2026-12-05 ko mili
 - Projects kab complete hue (saal)
 - WhatsApp number (phone wala hi hai ya alag, confirm karna hai)
 - Office ka pata

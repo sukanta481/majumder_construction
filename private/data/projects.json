@@ -16,11 +16,21 @@
     "land_katha": 3,
     "floors": "G+4",
     "flats": 16,
-    "flat_types": ["2 BHK", "3 BHK"],
+    "flat_types": [
+      "2 BHK",
+      "3 BHK"
+    ],
     "summary": "A completed residential building in Rabindra Pally, Keshtopur, with 16 flats in 2 BHK and 3 BHK sizes and a lift. All flats are sold.",
     "units": [],
-    "amenities": ["Lift"],
-    "images": [],
+    "amenities": [
+      "Lift"
+    ],
+    "images": [
+      {
+        "file": "alpona-apartment.webp",
+        "alt": "Alpona Apartment, the completed building in Rabindra Pally, Keshtopur"
+      }
+    ],
     "floor_plans": [],
     "progress_photos": []
   },
@@ -41,11 +51,19 @@
     "land_katha": 2.5,
     "floors": "G+4",
     "flats": 12,
-    "flat_types": ["1 BHK", "2 BHK"],
+    "flat_types": [
+      "1 BHK",
+      "2 BHK"
+    ],
     "summary": "A completed residential building in Jyangra, Baguihati, with 12 flats in 1 BHK and 2 BHK sizes. All flats are sold.",
     "units": [],
     "amenities": [],
-    "images": [],
+    "images": [
+      {
+        "file": "swarno-apartment.webp",
+        "alt": "Swarno Apartment, the completed building in Jyangra, Baguihati"
+      }
+    ],
     "floor_plans": [],
     "progress_photos": []
   },
@@ -66,11 +84,21 @@
     "land_katha": 3.5,
     "floors": "G+4",
     "flats": 12,
-    "flat_types": ["1 BHK", "2 BHK"],
+    "flat_types": [
+      "1 BHK",
+      "2 BHK"
+    ],
     "summary": "A completed residential building in Hanapara, Keshtopur, with 12 flats in 1 BHK and 2 BHK sizes and a lift. All flats are sold. Arpita Apartment 2 is its sister building.",
     "units": [],
-    "amenities": ["Lift"],
-    "images": [],
+    "amenities": [
+      "Lift"
+    ],
+    "images": [
+      {
+        "file": "arpita-apartment-1.webp",
+        "alt": "Arpita Apartment 1, the completed building in Hanapara, Keshtopur"
+      }
+    ],
     "floor_plans": [],
     "progress_photos": []
   },
@@ -91,11 +119,21 @@
     "land_katha": 3.5,
     "floors": "G+4",
     "flats": 10,
-    "flat_types": ["1 BHK", "2 BHK"],
+    "flat_types": [
+      "1 BHK",
+      "2 BHK"
+    ],
     "summary": "A completed residential building in Hanapara, Keshtopur, with 10 flats in 1 BHK and 2 BHK sizes and a lift. All flats are sold. Arpita Apartment 1 is its sister building.",
     "units": [],
-    "amenities": ["Lift"],
-    "images": [],
+    "amenities": [
+      "Lift"
+    ],
+    "images": [
+      {
+        "file": "arpita-apartment-2.webp",
+        "alt": "Arpita Apartment 2, the completed building in Hanapara, Keshtopur"
+      }
+    ],
     "floor_plans": [],
     "progress_photos": []
   },
@@ -116,10 +154,14 @@
     "land_katha": 2,
     "floors": "G+3",
     "flats": 8,
-    "flat_types": ["2 BHK"],
+    "flat_types": [
+      "2 BHK"
+    ],
     "summary": "A completed residential building in Mission Bazar, Keshtopur, with 8 flats in 2 BHK size and a lift. All flats are sold.",
     "units": [],
-    "amenities": ["Lift"],
+    "amenities": [
+      "Lift"
+    ],
     "images": [],
     "floor_plans": [],
     "progress_photos": []
