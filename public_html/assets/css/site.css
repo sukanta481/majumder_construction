@@ -81,7 +81,7 @@ section{padding:56px 0}
 .pic figcaption{position:absolute;right:12px;bottom:12px;padding:2px 10px;background:var(--white);color:var(--stone);font-size:13px}
 .pic .tags{position:absolute;left:0;top:16px;display:flex;margin:0}
 .tag{padding:4px 14px;color:var(--white);font-size:14px;font-weight:600}
-.ongoing{background:var(--orange)}.completed{background:var(--green)}.upcoming{background:var(--blue)}.sample{background:var(--ink)}
+.ongoing{background:var(--orange)}.completed{background:var(--green)}.upcoming{background:var(--blue)}.sample{background:var(--ink)}.sold{background:var(--charcoal)}
 .rera{margin:0;max-width:none;font-size:14px;line-height:1.5;text-align:right;color:var(--ink)}
 .facts{display:flex;flex-wrap:wrap;gap:4px 20px;color:var(--stone)}
 .facts span{display:inline-flex;gap:8px;align-items:center}
@@ -147,6 +147,7 @@ dd{margin:0;font-weight:600}
 .project-main aside{background:var(--concrete);padding:24px;display:flex;flex-direction:column;gap:12px}
 .project-main aside h2{font-size:26px;margin:0}
 .project-main .track{margin-bottom:auto}
+.sold-note{margin:0;font-weight:600}
 .project-main .track ol{grid-template-columns:1fr;gap:4px;margin:0 0 20px}
 .project-main .track li{border:0;border-left:6px solid var(--line);padding:8px 14px;font-size:16px}
 .project-main .track .done{border-color:var(--orange)}

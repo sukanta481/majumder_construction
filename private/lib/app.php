@@ -125,6 +125,38 @@ function stage_text(array $p): string
     return "$n of 5 stages complete. Next: " . STAGES[$n];
 }
 
+/** Short facts about the building, such as "G+4 · 16 flats · 2 BHK, 3 BHK". */
+function building_facts(array $p): array
+{
+    $out = [];
+    if (!empty($p['possession'])) {
+        $out[] = 'Possession: ' . $p['possession'];
+    }
+    if (!empty($p['floors'])) {
+        $out[] = $p['floors'];
+    }
+    if (!empty($p['flats'])) {
+        $out[] = $p['flats'] . ' flats';
+    }
+    if (!empty($p['flat_types'])) {
+        $out[] = implode(', ', $p['flat_types']);
+    }
+    return $out;
+}
+
+/** Floors written out in words, e.g. "G+4" becomes "Ground + 4 floors". */
+function floors_text(string $floors): string
+{
+    return preg_match('/^G\+(\d+)$/', $floors, $m) ? "Ground + {$m[1]} floors" : $floors;
+}
+
+/** Land in katha, with square feet (1 katha = 720 sq ft in West Bengal). */
+function land_text(float $katha): string
+{
+    $k = rtrim(rtrim(number_format($katha, 1), '0'), '.');
+    return "$k katha (about " . number_format($katha * 720) . ' sq ft)';
+}
+
 function show_date(string $date): string
 {
     $d = DateTime::createFromFormat('!Y-m-d', $date);
@@ -148,7 +180,8 @@ function art(array $q): string
 function project_art(array $p): string
 {
     $n = crc32($p['slug']);
-    return art(['stage' => $p['stage'], 'levels' => 5 + $n % 2, 'bays' => 4 + intdiv($n, 7) % 2]);
+    $upper = preg_match('/^G\+(\d+)$/', $p['floors'] ?? '', $m) ? (int) $m[1] : 4 + $n % 2;
+    return art(['stage' => $p['stage'], 'levels' => max(4, min(7, $upper + 1)), 'bays' => 4 + intdiv($n, 7) % 2]);
 }
 
 function icon(string $name): string

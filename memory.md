@@ -12,6 +12,7 @@
 - 2026-12-03: Live at majumderconstruction.in. Pushing to `main` deploys by itself (docs/deployment.md). Live config has no SMTP yet, so the form is hidden.
 - 2026-12-03: Speed and AI fixes: fonts no longer block the page, WebP logo, year-long file cache, robots.txt, sitemap, llms.txt, JSON-LD, canonical and share tags. Before: mobile 96, desktop 100, AI scan 48.
 - 2026-12-03: Fonts self-hosted in `assets/fonts/`. Privacy page updated.
+- 2026-12-05: Added 5 completed projects (Alpona, Swarno, Arpita 1 and 2, Swarnabha), all sold out. Hidden until the client confirms RERA numbers or exemption. Ongoing projects and photos to come.
 
 ## Decisions
 - Spelling "Majumder"

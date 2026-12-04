@@ -12,7 +12,7 @@ echo "## Contact\n\n- Owner: {$s['owner']}\n- Phone: {$s['phone_display']}\n- Em
 echo $s['address'] !== '' ? "- Address: {$s['address']}\n" : '';
 echo "\n## Projects\n\n";
 foreach ($list as $p) {
-    echo "- [{$p['name']}](" . url('projects/' . $p['slug']) . "): {$p['location']}. " . STATUSES[$p['status']] . '. ' . stage_text($p) . ".\n";
+    echo "- [{$p['name']}](" . url('projects/' . $p['slug']) . "): {$p['location']}. " . STATUSES[$p['status']] . '. ' . implode(', ', building_facts($p)) . (!empty($p['sold_out']) ? '. All flats sold' : '') . ".\n";
 }
 echo $list ? '' : "No projects are published yet. Call to ask about current projects.\n";
 echo "\n## Pages\n\n";

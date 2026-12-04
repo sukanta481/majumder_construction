@@ -12,19 +12,26 @@ view('header', ['title' => $p['name'] . ': Majumder Construction', 'description'
 <div class="wrap project">
   <p class="crumb"><a href="<?= e(url('projects')) ?>">Projects</a> / <?= e($p['name']) ?></p>
   <div class="project-head">
-    <div><h1><?= e($p['name']) ?></h1><p class="facts"><span><?= icon('pin') ?><?= e($p['location']) ?></span><span><?= icon('date') ?>Possession: <?= e($p['possession']) ?></span></p></div>
+    <div><h1><?= e($p['name']) ?></h1><p class="facts"><span><?= icon('pin') ?><?= e($p['location']) ?></span><?php foreach (building_facts($p) as $f): ?><span><?= e($f) ?></span><?php endforeach ?></p></div>
     <?php view('rera', ['p' => $p]) ?>
   </div>
   <div class="project-main">
     <?php view('photo', ['p' => $p, 'eager' => true]) ?>
     <aside><h2>Building progress</h2><?php view('track', ['p' => $p]) ?>
-    <a class="btn" href="#contact">Plan a site visit</a><a class="btn dark" href="tel:<?= e(site()['phone']) ?>"><?= icon('phone') ?>Call us</a></aside>
+    <?php if (!empty($p['sold_out'])): ?><p class="sold-note">All flats here are sold. Call us to ask about our current projects.</p><?php else: ?><a class="btn" href="#contact">Plan a site visit</a><?php endif ?><a class="btn dark" href="tel:<?= e(site()['phone']) ?>"><?= icon('phone') ?>Call us</a></aside>
   </div>
 </div>
 <section class="info"><div class="wrap two">
   <div><h2>About the project</h2><p><?= e($p['summary']) ?></p>
   <?php if (!empty($p['price'])): ?><p>Price: <?= e($p['price']) ?></p><?php endif ?>
   <?php if (!empty($p['map_url'])): ?><p><a href="<?= e($p['map_url']) ?>">Open in Google Maps</a></p><?php endif ?></div>
+  <?php if (!empty($p['floors']) || !empty($p['flats']) || !empty($p['land_katha'])): ?><div><h2>The building</h2><table><tbody>
+  <?php if (!empty($p['land_katha'])): ?><tr><th scope="row">Land</th><td><?= e(land_text((float) $p['land_katha'])) ?></td></tr><?php endif ?>
+  <?php if (!empty($p['floors'])): ?><tr><th scope="row">Floors</th><td><?= e(floors_text($p['floors'])) ?></td></tr><?php endif ?>
+  <?php if (!empty($p['flats'])): ?><tr><th scope="row">Flats</th><td><?= (int) $p['flats'] ?></td></tr><?php endif ?>
+  <?php if (!empty($p['flat_types'])): ?><tr><th scope="row">Flat types</th><td><?= e(implode(', ', $p['flat_types'])) ?></td></tr><?php endif ?>
+  <?php if (!empty($p['sold_out'])): ?><tr><th scope="row">Availability</th><td>All flats sold</td></tr><?php endif ?>
+  </tbody></table></div><?php endif ?>
   <?php if (!empty($p['units'])): ?><div><h2>Flat sizes</h2><table><thead><tr><th scope="col">Type</th><th scope="col">Size</th></tr></thead><tbody>
   <?php foreach ($p['units'] as $u): ?><tr><td><?= e($u['type']) ?></td><td><?= e(number_format($u['size_sqft'])) ?> sq ft</td></tr><?php endforeach ?></tbody></table></div><?php endif ?>
   <?php if (!empty($p['amenities'])): ?><div><h2>Amenities</h2><ul class="plain"><?php foreach ($p['amenities'] as $a): ?><li><?= e($a) ?></li><?php endforeach ?></ul></div><?php endif ?>
