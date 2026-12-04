@@ -14,6 +14,7 @@
 - 2026-12-03: Fonts self-hosted in `assets/fonts/`. Privacy page updated.
 - 2026-12-05: Added 5 completed projects (Alpona, Swarno, Arpita 1 and 2, Swarnabha), all sold out. On 2026-12-05 the user confirmed none needs RERA, so they are live. Ongoing projects and photos to come.
 - 2026-12-05: Photos added for Alpona, Swarno, Arpita 1 and 2 (name banner cropped off, WebP). Swarnabha still uses the drawing.
+- 2026-12-05: Five-stage section now uses sample photos the user made with AI (labelled as sample images).
 
 ## Decisions
 - Spelling "Majumder"
