@@ -22,7 +22,10 @@ view('header', [
 ]);
 ?>
 <section class="hero">
+  <picture>
+  <source media="(max-width:1023px)" srcset="<?= e(asset('img/brand/hero-m-720.webp')) ?> 720w, <?= e(asset('img/brand/hero-m.webp')) ?> 972w" sizes="100vw" width="972" height="960">
   <img src="<?= e(asset('img/brand/hero.webp')) ?>" srcset="<?= e(asset('img/brand/hero-900.webp')) ?> 900w, <?= e(asset('img/brand/hero.webp')) ?> 1800w" sizes="100vw" width="1800" height="960" alt="Four completed buildings by Majumder Construction: Swarno, Alpona and Arpita Apartments 1 and 2" fetchpriority="high">
+  </picture>
   <div class="wrap"><div class="hero-text">
     <p class="eyebrow">Promoter and builder since <?= e(site()['since']) ?></p>
     <?php if ($done): ?><h1>Homes we have built across <?= e(site()['area']) ?></h1>
