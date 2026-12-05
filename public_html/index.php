@@ -11,17 +11,27 @@ if (stripos($_SERVER['HTTP_ACCEPT'] ?? '', 'text/markdown') !== false) {
 
 $list = projects();
 usort($list, fn($a, $b) => ($b['status'] === 'ongoing') <=> ($a['status'] === 'ongoing'));
+
+// Hero figures come from the real projects, never from samples.
+$done = array_values(array_filter($list, fn($p) => $p['status'] === 'completed' && empty($p['sample'])));
+$flats = array_sum(array_map(fn($p) => (int) ($p['flats'] ?? 0), $done));
+$areas = array_values(array_unique(array_map(fn($p) => trim((string) strrchr(',' . $p['location'], ','), ', '), $done)));
+$area_text = count($areas) > 1 ? implode(', ', array_slice($areas, 0, -1)) . ' and ' . end($areas) : ($areas[0] ?? '');
+$all_sold = $done && count(array_filter($done, fn($p) => !empty($p['sold_out']))) === count($done);
 view('header', [
     'title' => 'Majumder Construction: promoter and builder since 2017',
     'description' => 'Majumder Construction is a real estate promoter and builder, led by Bappa Majumder since 2017. See each project and the building stage it has reached.',
 ]);
 ?>
 <section class="hero">
-  <img src="<?= e(art(['dusk' => 1, 'levels' => 6, 'bays' => 5])) ?>" width="1800" height="960" alt="" fetchpriority="high">
+  <img src="<?= e(asset('img/brand/hero.webp')) ?>" srcset="<?= e(asset('img/brand/hero-900.webp')) ?> 900w, <?= e(asset('img/brand/hero.webp')) ?> 1800w" sizes="100vw" width="1800" height="960" alt="Four completed buildings by Majumder Construction: Swarno, Alpona and Arpita Apartments 1 and 2" fetchpriority="high">
   <div class="wrap"><div class="hero-text">
-    <h1>Watch your home get built, floor by floor</h1>
-    <p>Majumder Construction shows the current stage of every project, with the date it was last updated.</p>
-    <p class="actions"><a class="btn" href="<?= e(url('projects')) ?>">See projects</a><a class="btn ghost" href="#contact">Plan a site visit</a></p>
+    <p class="eyebrow">Promoter and builder since <?= e(site()['since']) ?></p>
+    <?php if ($done): ?><h1>Homes we have built in <?= e($area_text) ?></h1>
+    <p class="stats"><?= count($done) ?> buildings completed<?php if ($flats): ?> · <?= $flats ?> flats<?php endif ?><?php if ($all_sold): ?> · all sold<?php endif ?></p>
+    <?php else: ?><h1>Homes built with care, floor by floor</h1><?php endif ?>
+    <p>Each project page shows the building, its flats and the stage it has reached.</p>
+    <p class="actions"><a class="btn" href="<?= e(url('projects')) ?>">See our projects</a><a class="btn ghost" href="tel:<?= e(site()['phone']) ?>"><?= icon('phone') ?>Call us</a></p>
   </div></div>
 </section>
 
