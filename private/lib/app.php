@@ -192,6 +192,7 @@ function icon(string $name): string
         'mail' => 'M2 4h20v16H2zM2 6l10 7L22 6',
         'pin' => 'M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0zM12 7a3 3 0 1 0 0 6 3 3 0 0 0 0-6z',
         'date' => 'M3 5h18v16H3zM3 10h18M8 2v5M16 2v5',
+        'chat' => 'M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z',
         'arrow' => 'M5 12h14M13 6l6 6-6 6',
     ];
     return '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="' . $paths[$name] . '"/></svg>';

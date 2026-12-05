@@ -8,12 +8,12 @@
 | Kaam ka ilaaka | Poore Kolkata mein (user, 2026-12-05) |
 | Phone | +91 94774 33492 |
 | RERA | 5 completed projects: user ne 2026-12-05 ko confirm kiya ki RERA ki zaroorat nahi |
+| WhatsApp | Phone wala hi: +91 94774 33492 (user, 2026-12-05) |
 | Email | majumdarconstruction20@gmail.com |
 
 ## Abhi baaki
 - Ongoing projects ki details
 - Swarnabha Apartment ki photo; baaki 4 ki photos 2026-12-05 ko mili
 - Projects kab complete hue (saal)
-- WhatsApp number (phone wala hi hai ya alag, confirm karna hai)
 - Office ka pata
 - Flat sizes (sq ft), floor plans

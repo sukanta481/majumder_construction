@@ -10,6 +10,6 @@
 </div></footer>
 <?php if (config('preview') === true): ?><p class="preview">Preview: "Sample" projects are not real</p><?php endif ?>
 <div class="bar"><a href="tel:<?= e(site()['phone']) ?>"><?= icon('phone') ?>Call</a>
-<?php if (site()['whatsapp'] !== ''): ?><a href="https://wa.me/<?= e(ltrim(site()['whatsapp'], '+')) ?>">WhatsApp</a><?php else: ?><a href="<?= e(url('contact')) ?>"><?= icon('mail') ?>Enquire</a><?php endif ?></div>
+<?php if (site()['whatsapp'] !== ''): ?><a href="https://wa.me/<?= e(ltrim(site()['whatsapp'], '+')) ?>?text=<?= e(rawurlencode('Hello, I saw your website and would like to know about your projects.')) ?>"><?= icon('chat') ?>WhatsApp</a><?php else: ?><a href="<?= e(url('contact')) ?>"><?= icon('mail') ?>Enquire</a><?php endif ?></div>
 </body>
 </html>
