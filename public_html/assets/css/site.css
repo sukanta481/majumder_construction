@@ -199,9 +199,9 @@ section{padding:88px 0}
 }
 @media(min-width:1024px){
 .hero{display:block;min-height:clamp(520px,calc(100vh - 124px),680px)}
-.hero>img{position:absolute;inset:0;height:100%;object-position:100% 22%}
+.hero>img{position:absolute;inset:0;height:100%;object-position:0 22%}
 .hero .wrap{position:relative;width:100%}
-.hero-text{width:43%;padding:104px 0}
+.hero-text{width:40%;padding:104px 0}
 .card.lead{flex-direction:row}
 .card.lead .pic{flex:0 0 56%}
 .card.lead .pic img{height:100%;aspect-ratio:auto}
