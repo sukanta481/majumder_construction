@@ -37,8 +37,9 @@ view('header', [
 </section>
 
 <section id="projects"><div class="wrap">
-  <div class="head"><h2>Our projects</h2><p>Open a project to see its flat sizes, RERA details and building progress.</p></div>
-  <?php if ($list): ?><div class="cards"><?php foreach (array_slice($list, 0, 3) as $i => $p) view('card', ['p' => $p, 'lead' => $i === 0]) ?></div>
+  <div class="head slide-head"><div><h2>Our projects</h2><p>Open a project to see its flat sizes, RERA details and building progress.</p></div>
+  <?php if (count($list) > 1): ?><div class="slide-nav" hidden><button type="button" class="slide-btn prev" data-dir="-1" aria-controls="project-slider" aria-label="Previous projects"><?= icon('arrow') ?></button><button type="button" class="slide-btn" data-dir="1" aria-controls="project-slider" aria-label="Next projects"><?= icon('arrow') ?></button></div><?php endif ?></div>
+  <?php if ($list): ?><div class="cards slider" id="project-slider" role="region" aria-label="Projects" tabindex="0"><?php foreach ($list as $p) view('card', ['p' => $p]) ?></div>
   <p class="all"><a class="btn dark" href="<?= e(url('projects')) ?>">All projects</a></p>
   <?php else: ?><p>Project details are coming soon. Please call us to ask about current projects.</p><?php endif ?>
 </div></section>
