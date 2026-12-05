@@ -100,9 +100,10 @@ function business_json(): string
         'name' => $s['name'],
         'url' => url(),
         'logo' => url('assets/img/brand/logo.png'),
-        'description' => "Real estate promoter and builder, led by {$s['owner']} since {$s['since']}.",
+        'description' => "Real estate promoter and builder in {$s['area']}, led by {$s['owner']} since {$s['since']}.",
         'foundingDate' => (string) $s['since'],
         'founder' => ['@type' => 'Person', 'name' => $s['owner']],
+        'areaServed' => $s['area'],
         'telephone' => $s['phone'],
         'email' => $s['email'],
     ];

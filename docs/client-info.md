@@ -5,6 +5,7 @@
 | Company | Majumder Construction |
 | Owner | Bappa Majumder |
 | Since | 2017 |
+| Kaam ka ilaaka | Poore Kolkata mein (user, 2026-12-05) |
 | Phone | +91 94774 33492 |
 | RERA | 5 completed projects: user ne 2026-12-05 ko confirm kiya ki RERA ki zaroorat nahi |
 | Email | majumdarconstruction20@gmail.com |

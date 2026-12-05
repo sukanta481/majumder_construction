@@ -6,7 +6,7 @@ header('Content-Type: ' . (!empty($markdown) ? 'text/markdown' : 'text/plain') .
 $s = site();
 $list = array_filter(projects(), fn($p) => empty($p['sample']));
 
-echo "# {$s['name']}\n\n> Real estate promoter and builder, led by {$s['owner']} since {$s['since']}.\n\n";
+echo "# {$s['name']}\n\n> Real estate promoter and builder in {$s['area']}, led by {$s['owner']} since {$s['since']}.\n\n";
 echo "The website shows the building stage of each project, with the date it was last updated. The five stages are: " . implode(', ', STAGES) . ".\n\n";
 echo "## Contact\n\n- Owner: {$s['owner']}\n- Phone: {$s['phone_display']}\n- Email: {$s['email']}\n";
 echo $s['address'] !== '' ? "- Address: {$s['address']}\n" : '';
