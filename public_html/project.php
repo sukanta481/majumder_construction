@@ -23,13 +23,14 @@ view('header', ['title' => $p['name'] . ': Majumder Construction', 'description'
 </div>
 <section class="info"><div class="wrap two">
   <div><h2>About the project</h2><p><?= e($p['summary']) ?></p>
-  <?php if (!empty($p['price'])): ?><p>Price: <?= e($p['price']) ?></p><?php endif ?>
   <?php if (!empty($p['map_url'])): ?><p><a href="<?= e($p['map_url']) ?>">Open in Google Maps</a></p><?php endif ?></div>
-  <?php if (!empty($p['floors']) || !empty($p['flats']) || !empty($p['land_katha'])): ?><div><h2>The building</h2><table><tbody>
+  <?php if (!empty($p['floors']) || !empty($p['flats']) || !empty($p['land_katha']) || !empty($p['price'])): ?><div><h2>The building</h2><table><tbody>
   <?php if (!empty($p['land_katha'])): ?><tr><th scope="row">Land</th><td><?= e(land_text((float) $p['land_katha'])) ?></td></tr><?php endif ?>
   <?php if (!empty($p['floors'])): ?><tr><th scope="row">Floors</th><td><?= e(floors_text($p['floors'])) ?></td></tr><?php endif ?>
-  <?php if (!empty($p['flats'])): ?><tr><th scope="row">Flats</th><td><?= (int) $p['flats'] ?></td></tr><?php endif ?>
+  <?php if (!empty($p['towers']) && (int) $p['towers'] > 1): ?><tr><th scope="row">Towers</th><td><?= (int) $p['towers'] ?></td></tr><?php endif ?>
+  <?php if (!empty($p['flats'])): ?><tr><th scope="row">Flats</th><td><?= (int) $p['flats'] ?><?php if (!empty($p['towers']) && (int) $p['towers'] > 1 && $p['flats'] % $p['towers'] === 0): ?> (<?= intdiv((int) $p['flats'], (int) $p['towers']) ?> in each tower)<?php endif ?></td></tr><?php endif ?>
   <?php if (!empty($p['flat_types'])): ?><tr><th scope="row">Flat types</th><td><?= e(implode(', ', $p['flat_types'])) ?></td></tr><?php endif ?>
+  <?php if (!empty($p['price'])): ?><tr><th scope="row">Price</th><td><?= e($p['price']) ?></td></tr><?php endif ?>
   <?php if (!empty($p['sold_out'])): ?><tr><th scope="row">Availability</th><td>All flats sold</td></tr><?php endif ?>
   </tbody></table></div><?php endif ?>
   <?php if (!empty($p['units'])): ?><div><h2>Flat sizes</h2><table><thead><tr><th scope="col">Type</th><th scope="col">Size</th></tr></thead><tbody>

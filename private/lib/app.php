@@ -136,6 +136,9 @@ function building_facts(array $p): array
     if (!empty($p['floors'])) {
         $out[] = $p['floors'];
     }
+    if (!empty($p['towers']) && (int) $p['towers'] > 1) {
+        $out[] = (int) $p['towers'] . ' towers';
+    }
     if (!empty($p['flats'])) {
         $out[] = $p['flats'] . ' flats';
     }

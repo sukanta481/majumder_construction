@@ -165,5 +165,72 @@
     "images": [],
     "floor_plans": [],
     "progress_photos": []
+  },
+  {
+    "slug": "swarnabha-enclave",
+    "name": "Swarnabha Enclave",
+    "published": true,
+    "status": "ongoing",
+    "sold_out": false,
+    "rera_number": "",
+    "rera_exempt_confirmed": false,
+    "location": "Gouranganagar, near New Town",
+    "map_url": "",
+    "price": "Flats ₹3,800 per sq ft · Shop of 280 sq ft ₹25 lakh",
+    "possession": "",
+    "stage": 1,
+    "last_updated": "2026-12-06",
+    "land_katha": 7,
+    "floors": "G+3",
+    "flat_types": [
+      "1 BHK",
+      "2 BHK",
+      "3 BHK",
+      "Shops"
+    ],
+    "summary": "A new building on 7 katha in Gouranganagar, near New Town, with 1, 2 and 3 BHK flats above shops on the ground floor. It has a lift and car parking. The structure is being built now.",
+    "units": [],
+    "amenities": [
+      "Lift",
+      "Car parking"
+    ],
+    "images": [
+      {
+        "file": "swarnabha-enclave.webp",
+        "alt": "Artist's impression of Swarnabha Enclave: a G+3 building with shops and parking on the ground floor",
+        "render": true
+      }
+    ],
+    "floor_plans": [],
+    "progress_photos": []
+  },
+  {
+    "slug": "swarnabha-apartment-2",
+    "name": "Swarnabha Apartment 2",
+    "published": true,
+    "status": "ongoing",
+    "sold_out": false,
+    "rera_number": "",
+    "rera_exempt_confirmed": false,
+    "location": "Chinar Park, near Captain Bheri",
+    "map_url": "",
+    "price": "₹4,500 per sq ft",
+    "possession": "",
+    "stage": 2,
+    "last_updated": "2026-12-06",
+    "land_katha": 15,
+    "floors": "G+4",
+    "flats": 40,
+    "flat_types": [
+      "1 BHK",
+      "2 BHK"
+    ],
+    "summary": "Two G+4 towers on 15 katha in Chinar Park, near Captain Bheri, with 20 flats in each tower in 1 BHK and 2 BHK sizes. The structure is up and brickwork is going on now.",
+    "units": [],
+    "amenities": [],
+    "images": [],
+    "floor_plans": [],
+    "progress_photos": [],
+    "towers": 2
   }
 ]

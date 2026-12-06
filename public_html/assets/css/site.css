@@ -78,6 +78,7 @@ section{padding:56px 0}
 .card h3 a::after{content:"";position:absolute;inset:0}
 .card .rera a{position:relative;z-index:1}
 .card .track{margin-top:auto}
+.price{margin:4px 0 12px;color:var(--ink);font-weight:600}
 .more{display:flex;gap:8px;align-items:center;margin:20px 0 0;color:var(--orange-deep);font-weight:600}
 .pic{position:relative;margin:0;background:var(--concrete)}
 .pic img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 35%}

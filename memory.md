@@ -16,6 +16,8 @@
 - 2026-12-05: Photos added for Alpona, Swarno, Arpita 1 and 2 (name banner cropped off, WebP). Swarnabha still uses the drawing.
 - 2026-12-05: Five-stage section now uses sample photos the user made with AI (labelled as sample images).
 - 2026-12-05: New hero: banner built from the 4 real project photos (no AI), text and figures (buildings, flats, areas) come from projects.json.
+- 2026-12-05: Home page projects in a slider; all cards the same size.
+- 2026-12-06: Added 2 ongoing projects, Swarnabha Enclave (render image, labelled artist's impression) and Swarnabha Apartment 2. Both stay hidden until the client gives RERA numbers (rera_exempt_confirmed is false). Cards and pages now show price and towers.
 
 ## Decisions
 - Spelling "Majumder"
