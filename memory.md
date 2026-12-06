@@ -3,7 +3,7 @@
 ## Done
 - 2026-12-03: Research report (`docs/research/report.html`)
 - 2026-12-03: Chose PHP + data file. Planning files and folders created.
-- 2026-12-03: Phase 2 preview: home, project page, 404. Samples live in `private/data/projects.sample.json` and show only when `preview` is true in config.
+- 2026-12-03: Phase 2 preview: home, project page, 404. Sample projects were deleted on 2026-12-06.
 - 2026-12-03: User found the first design generic. Redesigned around drawings of the building at each stage.
 - 2026-12-03: User approved the redesign. Phase 3 pages built. Email changed to majumdarconstruction20@gmail.com.
 - 2026-12-03: Hamburger menu. Enquiry form built with PHPMailer 6.12.0 and tested with a fake mail server. Real mailbox not tested.

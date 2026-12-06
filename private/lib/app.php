@@ -43,11 +43,6 @@ function projects(): array
     static $list = null;
     if ($list === null) {
         $list = array_values(array_filter(read_json('projects'), 'is_public'));
-        if (config('preview') === true) {
-            foreach (read_json('projects.sample') as $p) {
-                $list[] = $p + ['sample' => true];
-            }
-        }
     }
     return $list;
 }

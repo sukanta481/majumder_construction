@@ -4,7 +4,7 @@
 return [
     'base_url' => 'http://localhost/Majumder_construction/public_html',
     'debug' => false,
-    // true shows sample projects and hides the site from Google. Must be false when live.
+    // true shows the form without SMTP and hides the site from Google. Must be false when live.
     'preview' => false,
     'smtp' => [
         'host' => '',

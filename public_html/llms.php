@@ -4,7 +4,7 @@ require_once __DIR__ . '/../private/lib/app.php';
 // Plain text summary for AI tools. index.php also serves it as Markdown.
 header('Content-Type: ' . (!empty($markdown) ? 'text/markdown' : 'text/plain') . '; charset=UTF-8');
 $s = site();
-$list = array_filter(projects(), fn($p) => empty($p['sample']));
+$list = projects();
 
 echo "# {$s['name']}\n\n> Real estate promoter and builder in {$s['area']}, led by {$s['owner']} since {$s['since']}.\n\n";
 echo "The website shows the building stage of each project, with the date it was last updated. The five stages are: " . implode(', ', STAGES) . ".\n\n";

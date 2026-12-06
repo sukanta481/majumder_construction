@@ -12,8 +12,7 @@ if (stripos($_SERVER['HTTP_ACCEPT'] ?? '', 'text/markdown') !== false) {
 $list = projects();
 usort($list, fn($a, $b) => ($b['status'] === 'ongoing') <=> ($a['status'] === 'ongoing'));
 
-// Hero figures come from the real projects, never from samples.
-$done = array_values(array_filter($list, fn($p) => $p['status'] === 'completed' && empty($p['sample'])));
+$done = array_values(array_filter($list, fn($p) => $p['status'] === 'completed'));
 $flats = array_sum(array_map(fn($p) => (int) ($p['flats'] ?? 0), $done));
 $all_sold = $done && count(array_filter($done, fn($p) => !empty($p['sold_out']))) === count($done);
 view('header', [

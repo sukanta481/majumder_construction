@@ -17,7 +17,7 @@ view('header', [
   <h1>Projects</h1>
   <nav class="filter" aria-label="Filter projects by status">
     <a href="<?= e(url('projects')) ?>" <?= $filter === '' ? 'aria-current="true"' : '' ?>>All <span><?= count($all) ?></span></a>
-    <?php foreach (STATUSES as $key => $label): ?><a href="<?= e(url('projects?status=' . $key)) ?>" <?= $filter === $key ? 'aria-current="true"' : '' ?>><?= $label ?> <span><?= $count[$key] ?? 0 ?></span></a><?php endforeach ?>
+    <?php foreach (STATUSES as $key => $label): if (empty($count[$key]) && $filter !== $key) continue; ?><a href="<?= e(url('projects?status=' . $key)) ?>" <?= $filter === $key ? 'aria-current="true"' : '' ?>><?= $label ?> <span><?= $count[$key] ?? 0 ?></span></a><?php endforeach ?>
   </nav>
   <?php if ($list): ?><h2 class="sr">Project list</h2><div class="cards"><?php foreach ($list as $p) view('card', ['p' => $p]) ?></div>
   <?php else: ?><p class="empty">There are no <?= $filter === '' ? '' : e(strtolower(STATUSES[$filter])) . ' ' ?>projects to show right now. <a href="tel:<?= e(site()['phone']) ?>">Call us</a> to ask what is coming.</p><?php endif ?>
