@@ -12,7 +12,7 @@
 | Email | majumdarconstruction20@gmail.com |
 
 ## Abhi baaki
-- Swarnabha Enclave aur Swarnabha Apartment 2 ke WBRERA numbers (tab tak dono site par chhupe hain)
+- Swarnabha Enclave aur Swarnabha Apartment 2 ke WBRERA numbers. User ne 2026-12-06 ko bataya: abhi registered nahi hain, isliye dono site par chhupe hain
 - Swarnabha Enclave: kitne flats aur shops; dono ongoing projects ki possession date aur flat sizes
 - Swarnabha Apartment ki photo; baaki 4 ki photos 2026-12-05 ko mili
 - Projects kab complete hue (saal)
