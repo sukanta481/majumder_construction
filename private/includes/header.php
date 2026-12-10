@@ -16,6 +16,11 @@
 <meta property="og:image" content="<?= e(url('assets/img/brand/logo.png')) ?>">
 <script type="application/ld+json"><?= business_json() ?></script>
 <?php endif ?>
+<link rel="icon" href="<?= e(url('favicon.ico')) ?>" sizes="48x48">
+<link rel="icon" href="<?= e(asset('img/brand/icon-192.png')) ?>" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="<?= e(url('apple-touch-icon.png')) ?>">
+<link rel="manifest" href="<?= e(url('site.webmanifest')) ?>">
+<meta name="theme-color" content="#CD4B03">
 <link rel="preload" href="<?= e(url('assets/fonts/pt-serif-700.woff2')) ?>" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="<?= e(url('assets/fonts/hind-siliguri-400.woff2')) ?>" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="<?= e(asset('css/site.css')) ?>">

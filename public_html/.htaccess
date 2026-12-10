@@ -19,6 +19,7 @@ RewriteRule ^ 404.php [L]
 
 # Files carry a version in their address, so browsers may keep them for a year.
 <IfModule mod_headers.c>
+AddType application/manifest+json .webmanifest
 <FilesMatch "\.(css|js|webp|png|jpg|svg|woff2)$">
 Header set Cache-Control "public, max-age=31536000"
 </FilesMatch>
