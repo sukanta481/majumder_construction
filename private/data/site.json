@@ -7,5 +7,10 @@
   "phone_display": "+91 94774 33492",
   "email": "majumdarconstruction20@gmail.com",
   "whatsapp": "+919477433492",
-  "address": ""
+  "address": "",
+  "office_map": "https://www.google.com/maps/search/?api=1&query=22.584503,88.386748",
+  "office_geo": {
+    "lat": 22.584503,
+    "lng": 88.386748
+  }
 }

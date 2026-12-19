@@ -8,6 +8,5 @@ view('header', [
 ]);
 view('contact', ['main' => true]);
 ?>
-<?php if (site()['address'] !== ''): ?><section><div class="wrap"><h2>Office</h2><p><?= e(site()['address']) ?></p></div></section><?php endif ?>
 <?php
 view('footer');

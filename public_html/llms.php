@@ -11,6 +11,7 @@ echo "The website shows the building stage of each project, with the date it was
 echo "## Contact\n\n- Owner: {$s['owner']}\n- Phone: {$s['phone_display']}\n- Email: {$s['email']}\n";
 echo $s['whatsapp'] !== '' ? "- WhatsApp: {$s['whatsapp']}\n" : '';
 echo $s['address'] !== '' ? "- Address: {$s['address']}\n" : '';
+echo !empty($s['office_map']) ? "- Office on Google Maps: {$s['office_map']}\n" : '';
 echo "\n## Projects\n\n";
 foreach ($list as $p) {
     echo "- [{$p['name']}](" . url('projects/' . $p['slug']) . "): {$p['location']}. " . STATUSES[$p['status']] . '. ' . implode(', ', building_facts($p)) . (!empty($p['sold_out']) ? '. All flats sold' : '') . ".\n";

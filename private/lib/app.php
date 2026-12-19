@@ -105,6 +105,12 @@ function business_json(): string
     if ($s['address'] !== '') {
         $org['address'] = $s['address'];
     }
+    if (!empty($s['office_geo'])) {
+        $org['geo'] = ['@type' => 'GeoCoordinates', 'latitude' => $s['office_geo']['lat'], 'longitude' => $s['office_geo']['lng']];
+    }
+    if (!empty($s['office_map'])) {
+        $org['hasMap'] = $s['office_map'];
+    }
     return json_encode(['@context' => 'https://schema.org', '@graph' => [
         $org,
         ['@type' => 'WebSite', '@id' => url('#website'), 'name' => $s['name'], 'url' => url(), 'publisher' => ['@id' => url('#business')]],
