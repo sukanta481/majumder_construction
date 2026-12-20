@@ -13,8 +13,6 @@ $list = projects();
 usort($list, fn($a, $b) => ($b['status'] === 'ongoing') <=> ($a['status'] === 'ongoing'));
 
 $done = array_values(array_filter($list, fn($p) => $p['status'] === 'completed'));
-$flats = array_sum(array_map(fn($p) => (int) ($p['flats'] ?? 0), $done));
-$all_sold = $done && count(array_filter($done, fn($p) => !empty($p['sold_out']))) === count($done);
 view('header', [
     'title' => 'Majumder Construction: promoter and builder since 2017',
     'description' => 'Majumder Construction is a real estate promoter and builder in Kolkata, led by Bappa Majumder since 2017. See each project and the building stage it has reached.',
@@ -28,7 +26,6 @@ view('header', [
   <div class="wrap"><div class="hero-text">
     <p class="eyebrow">Promoter and builder since <?= e(site()['since']) ?></p>
     <?php if ($done): ?><h1>Homes we have built across <?= e(site()['area']) ?></h1>
-    <p class="stats"><?= count($done) ?> buildings completed<?php if ($flats): ?> · <?= $flats ?> flats<?php endif ?><?php if ($all_sold): ?> · all sold<?php endif ?></p>
     <?php else: ?><h1>Homes built with care, floor by floor</h1><?php endif ?>
     <p>Each project page shows the building, its flats and the stage it has reached.</p>
     <p class="actions"><a class="btn" href="<?= e(url('projects')) ?>">See our projects</a><a class="btn ghost" href="tel:<?= e(site()['phone']) ?>"><?= icon('phone') ?>Call us</a></p>

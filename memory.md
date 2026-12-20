@@ -20,6 +20,7 @@
 - 2026-12-06: Added 2 ongoing projects, Swarnabha Enclave (render image, labelled artist's impression) and Swarnabha Apartment 2. Both stay hidden until the client gives RERA numbers (rera_exempt_confirmed is false). Cards and pages now show price and towers.
 - 2026-12-19: Office map pin added (site.json office_map, office_geo): contact box, footer, JSON-LD geo and hasMap, llms.txt. Written address still to come.
 - 2026-12-20: Office address added: 226/A Bagmari Road, Bagmari, Kolkata 700054 (site.json address, plus postal for a JSON-LD PostalAddress).
+- 2026-12-20: Removed the hero stats line ("5 buildings completed · 58 flats · all sold") at the user's request.
 
 ## Decisions
 - Spelling "Majumder"
