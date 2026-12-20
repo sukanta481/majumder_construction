@@ -7,7 +7,14 @@
   "phone_display": "+91 94774 33492",
   "email": "majumdarconstruction20@gmail.com",
   "whatsapp": "+919477433492",
-  "address": "",
+  "address": "226/A Bagmari Road, Bagmari, Kolkata 700054",
+  "postal": {
+    "street": "226/A Bagmari Road",
+    "locality": "Bagmari, Kolkata",
+    "region": "West Bengal",
+    "code": "700054",
+    "country": "IN"
+  },
   "office_map": "https://www.google.com/maps/search/?api=1&query=22.584503,88.386748",
   "office_geo": {
     "lat": 22.584503,

@@ -102,7 +102,10 @@ function business_json(): string
         'telephone' => $s['phone'],
         'email' => $s['email'],
     ];
-    if ($s['address'] !== '') {
+    if (!empty($s['postal'])) {
+        $a = $s['postal'];
+        $org['address'] = ['@type' => 'PostalAddress', 'streetAddress' => $a['street'], 'addressLocality' => $a['locality'], 'addressRegion' => $a['region'], 'postalCode' => $a['code'], 'addressCountry' => $a['country']];
+    } elseif ($s['address'] !== '') {
         $org['address'] = $s['address'];
     }
     if (!empty($s['office_geo'])) {

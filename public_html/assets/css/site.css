@@ -117,6 +117,7 @@ dd{margin:0;font-weight:600}
 .ways li{display:flex;gap:16px;align-items:start}
 .ways .icon{width:24px;height:24px;margin-top:4px}
 .ways a{display:block;color:var(--white);font-weight:600;font-size:20px;overflow-wrap:anywhere}
+.ways .addr{display:block;color:var(--white);font-size:16px;margin-top:2px}
 .form{background:var(--white);color:var(--ink);padding:28px;display:grid;gap:16px}
 .form label{font-weight:500;display:grid;gap:6px}
 .form input,.form select{width:100%;min-height:48px;padding:8px 12px;border:1px solid var(--stone);border-radius:0;background:var(--white);font:400 16px var(--sans);color:var(--ink)}
